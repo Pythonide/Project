@@ -1,0 +1,18 @@
+Network
+Username: network
+Password: netpass
+Storage
+Username: storage
+Password: storpass
+Backup
+Username: backup
+Password: backpass
+Endpoint
+Username: endpoint
+Password: endpass
+Windows
+Username: windows
+Password: winpass
+IAM
+Username: iam
+Password: iampass
